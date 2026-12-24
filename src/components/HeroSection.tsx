@@ -5,7 +5,7 @@ const HeroSection = () => {
   const [displayText, setDisplayText] = useState("");
   const [isTyping, setIsTyping] = useState(true);
   const fullText = "Emmanuel Ayodeji Adedeji";
-  const subtitle = "Data Scientist | Machine Learning & AI";
+  const subtitle = "Data Analytics | Machine Learning | Applied AI";
 
   useEffect(() => {
     let index = 0;

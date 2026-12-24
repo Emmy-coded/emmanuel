@@ -3,20 +3,20 @@ import { motion } from "framer-motion";
 const SkillsSection = () => {
   const skillCategories = [
     {
-      title: "Programming & Data",
-      skills: ["Python", "SQL", "Pandas", "NumPy"]
+      title: "Programming & Data — Intermediate",
+      skills: ["Python", "SQL", "pandas", "NumPy"]
     },
     {
-      title: "Machine Learning",
-      skills: ["Scikit-learn", "Predictive Modeling", "Feature Engineering", "Model Evaluation"]
+      title: "Machine Learning — Intermediate",
+      skills: ["Scikit-learn", "Statistics", "Feature Engineering", "Model Evaluation", "Generative AI / LLMs"]
     },
     {
-      title: "Analytics & Visualization",
-      skills: ["Data Analysis", "Matplotlib", "Seaborn", "Business Dashboards"]
+      title: "Analytics Methods",
+      skills: ["Data Cleaning", "Exploratory Data Analysis", "Classification", "Class Imbalance"]
     },
     {
-      title: "Tools & Platforms",
-      skills: ["Streamlit", "MySQL", "Git", "GitHub"]
+      title: "Foundational Tools",
+      skills: ["Excel", "Git", "GitHub"]
     }
   ];
 
@@ -40,8 +40,8 @@ const SkillsSection = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
         >
-          A practical toolkit built through projects, coursework, research, and
-          hands-on experimentation.
+          Skills developed through coursework, internship experience and academic
+          projects. Technologies used by portfolio repositories are described separately.
         </motion.p>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">

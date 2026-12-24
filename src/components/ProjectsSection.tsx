@@ -3,9 +3,18 @@ import { motion } from "framer-motion";
 const ProjectsSection = () => {
   const projects = [
     {
-      title: "Fraud Detection",
+      title: "Financial Fraud Detection — Academic Study",
       description:
-        "Machine learning project focused on detecting potentially fraudulent Nigerian financial transactions through data preprocessing, feature engineering, model comparison, and evaluation.",
+        "Compared five supervised models on 10,000 synthetic transaction records for my final-year study. The thesis reports XGBoost ROC-AUC of 97.1% and recall of 92.3%. These are academic results on synthetic data, not results from the separate public demo.",
+      technologies: ["Python", "SMOTE", "Model Evaluation"],
+      type: "Undergraduate Research",
+      status: "Completed",
+      link: ""
+    },
+    {
+      title: "Financial Fraud Detection — Public Demo",
+      description:
+        "Related four-model demonstration on 10,000 synthetic transactions using preprocessing, SMOTE and model evaluation under class imbalance.",
       technologies: ["Python", "Pandas", "Scikit-learn", "Machine Learning"],
       type: "Risk & Financial Analytics",
       status: "Completed",
@@ -14,7 +23,7 @@ const ProjectsSection = () => {
     {
       title: "Oil Price Forecasting",
       description:
-        "Time-series forecasting project exploring historical oil price patterns and building predictive models to support data-driven analysis of energy market trends.",
+        "Compares ARIMA and a naive forecasting baseline on simulated daily oil prices, evaluated using MAE, RMSE and MAPE.",
       technologies: ["Python", "Pandas", "Time Series", "Forecasting"],
       type: "Forecasting",
       status: "Completed",
@@ -23,27 +32,27 @@ const ProjectsSection = () => {
     {
       title: "Predictive Maintenance",
       description:
-        "Machine learning project for analyzing equipment-related data and predicting maintenance needs, with a focus on practical predictive analytics.",
+        "Compares regression and ensemble methods for predicting remaining useful life using simulated machine sensor data.",
       technologies: ["Python", "Pandas", "Scikit-learn", "Predictive Modeling"],
       type: "Machine Learning",
       status: "Completed",
       link: "https://github.com/Emmy-coded/predictive-maintenance"
     },
     {
-      title: "SQL Business Dashboard",
+      title: "Oil Well Production Analytics",
       description:
-        "SQL and Streamlit dashboard project combining database querying, data analysis, and interactive reporting to turn structured data into usable business insights.",
-      technologies: ["SQL", "MySQL", "Streamlit", "Data Visualization"],
+        "Queries simulated monthly well-production data using SQLite. The repository includes a Streamlit interface for exploring field-level production rates and downtime rankings.",
+      technologies: ["SQL", "SQLite", "Streamlit (project stack)", "Data Visualization"],
       type: "Analytics",
       status: "Completed",
       link: "https://github.com/Emmy-coded/SQL-dashboard"
     },
     {
-      title: "AI Research at NCAIR",
+      title: "Data Science Internship at NCAIR",
       description:
-        "Research experience exploring AI, robotics, and data-driven approaches to real-world problems during a data science and AI internship.",
+        "Internship experience practising data cleaning, exploratory analysis, SQL queries and foundational machine learning workflows.",
       technologies: ["AI/ML", "Data Science", "Research", "Python"],
-      type: "Research Experience",
+      type: "Internship Experience",
       status: "Completed",
       link: ""
     }
@@ -76,9 +85,9 @@ const ProjectsSection = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          Selected work across machine learning, forecasting, risk analytics, and
-          data applications. Each project is built to demonstrate practical
-          problem-solving, not just model training.
+          Selected academic work and public portfolio examples across machine learning,
+          forecasting, risk analytics, and data applications. The synthetic-data
+          projects demonstrate methods rather than live deployment results.
         </motion.p>
 
         <motion.div
@@ -146,7 +155,7 @@ const ProjectsSection = () => {
                     </motion.a>
                   ) : (
                     <span className="block w-full py-2 text-sm text-center border border-border rounded-lg text-muted-foreground">
-                      Research Experience
+                      {project.type}
                     </span>
                   )}
                 </div>

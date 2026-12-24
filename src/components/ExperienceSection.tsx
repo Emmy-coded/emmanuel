@@ -2,30 +2,28 @@ import { motion } from "framer-motion";
 
 const ExperienceSection = () => {
   const experience = {
-    title: "Intern - Data Science & AI",
-    company: "NITDA Nigeria (NCAIR)",
-    duration: "Apr 2024 - Oct 2024 · 7 months",
-    location: "Abuja, Federal Capital Territory, Nigeria · Hybrid",
+    title: "Data Science Intern",
+    company: "National Centre for Artificial Intelligence and Robotics (NCAIR / NITDA)",
+    duration: "March 2024 - October 2024",
+    location: "Abuja, Nigeria",
     description:
-      "Explored AI, robotics, and data-driven innovations to address real-world problems in Nigeria and beyond.",
+      "Practised data cleaning, exploratory analysis and SQL querying using Python (pandas, NumPy) and basic Excel. Structured raw data for analysis and applied statistical and machine learning foundations.",
     skills: [
-      "Machine Learning",
-      "Data Analysis",
-      "Statistical Data Analysis",
-      "Artificial Intelligence",
-      "Big Data",
-      "Data Science",
-      "Python Programming",
-      "Data Mining",
-      "Data Management",
-      "Deep Learning"
+      "Python",
+      "SQL",
+      "pandas",
+      "NumPy",
+      "Exploratory Data Analysis",
+      "Data Cleaning",
+      "Basic Excel",
+      "Machine Learning Foundations"
     ]
   };
 
   const education = {
     institution: "University of Ilorin, Nigeria",
     degree: "Bachelor of Science - Computer Science",
-    duration: "2021 - 2025",
+    duration: "Graduated October 2025",
     activities: "NACOSS",
     description:
       "Focused on Machine Learning and Software Engineering. Completed coursework in Machine Learning, Data Structures and Algorithms, Database Management Systems, and Artificial Intelligence.",
@@ -103,9 +101,35 @@ const ExperienceSection = () => {
                 Njikoka Zone · 2026
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Led digital literacy outreach initiatives, coordinated volunteers,
-                supported school-based training, and helped organize practical
-                computer and digital skills programmes for young learners.
+                Coordinated digital literacy outreach and an August 2026 computer-skills
+                programme for 30+ participants, managing curriculum, logistics and
+                stakeholder communication with the team.
+              </p>
+            </motion.div>
+
+            <motion.div
+              className="bg-surface p-8 rounded-2xl border border-border"
+              whileHover={{ y: -5 }}
+              transition={{ duration: 0.3 }}
+            >
+              <span className="text-xs text-primary font-mono uppercase tracking-wide">
+                Teaching
+              </span>
+              <h3 className="text-2xl font-semibold mt-2 mb-2">
+                Digital Technology Teacher
+              </h3>
+              <p className="text-primary font-medium mb-1">
+                Stella Maris Girls College (NYSC)
+              </p>
+              <p className="text-sm text-muted-foreground mb-4">
+                Anambra, Nigeria · November 2025 - October 2026
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                Taught foundational ICT and digital technology, prepared learning
+                materials, and explained technical concepts to secondary school students.
+              </p>
+              <p className="text-sm text-muted-foreground mt-3">
+                NYSC completed October 2026.
               </p>
             </motion.div>
           </motion.div>

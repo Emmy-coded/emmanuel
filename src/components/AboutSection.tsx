@@ -37,9 +37,10 @@ const AboutSection = () => {
                 and applied AI.
               </motion.p>
               <motion.p variants={itemVariants}>
-                My experience includes data science and AI work during my internship at
-                NCAIR, where I explored how data and intelligent systems can be applied
-                to real-world problems.
+                During my Data Science internship at NCAIR/NITDA in Abuja, I practised
+                data cleaning, exploratory analysis and SQL. I completed NYSC in
+                October 2026, with digital technology teaching and community
+                digital literacy leadership experience.
               </motion.p>
               <motion.p variants={itemVariants}>
                 I enjoy taking a problem from raw data through analysis, modeling,
