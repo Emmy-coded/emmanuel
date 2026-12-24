@@ -93,7 +93,7 @@ const HeroSection = () => {
               transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
             >
               <img
-                src="/emmanuel.jpg"
+                src={`${import.meta.env.BASE_URL}emmanuel.jpg`}
                 alt="Emmanuel Ayodeji Adedeji"
                 className="w-full h-full object-cover"
               />
@@ -178,7 +178,7 @@ const HeroSection = () => {
               View My Work
             </motion.a>
             <motion.a
-              href="/resume.pdf"
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3 border border-border text-foreground font-medium rounded-lg hover:bg-surface transition-all"

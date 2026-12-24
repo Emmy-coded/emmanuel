@@ -112,7 +112,7 @@ const ContactSection = () => {
                 Get In Touch
               </motion.a>
               <motion.a
-                href="/resume.pdf"
+                href={`${import.meta.env.BASE_URL}resume.pdf`}
                 download="Emmanuel Ayodeji Adedeji.pdf"
                 className="px-6 py-3 border border-border text-foreground font-medium rounded-lg hover:bg-surface transition-all"
                 whileHover={{ y: -2, scale: 1.02 }}
